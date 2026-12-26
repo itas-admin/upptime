@@ -1,7 +1,7 @@
 url: https://portal.itas.ca
-status: up
-code: 200
-responseTime: 651
-lastUpdated: 2026-12-26T02:42:28.547Z
+status: down
+code: 500
+responseTime: 318
+lastUpdated: 2026-12-26T09:44:47.176Z
 startTime: 2024-09-24T22:40:35.697Z
 generator: Upptime <https://github.com/upptime/upptime>
